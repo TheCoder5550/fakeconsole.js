@@ -1,0 +1,29 @@
+{
+  "private": true,
+  "name": "fakeconsole",
+  "version": "4.0.0",
+  "description": "Debug console for mobile",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheCoder5550/fakeconsole.js.git"
+  },
+  "keywords": [
+    "mobile",
+    "debug",
+    "console"
+  ],
+  "author": "Alfons Nilsson",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/TheCoder5550/fakeconsole.js/issues"
+  },
+  "homepage": "https://github.com/TheCoder5550/fakeconsole.js#readme",
+  "devDependencies": {
+    "webpack": "^5.101.3",
+    "webpack-cli": "^6.0.1"
+  }
+}
